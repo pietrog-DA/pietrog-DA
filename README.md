@@ -29,7 +29,7 @@ I moved into data after 15 years in hospitality (7 as a restaurant manager) and 
 
 ## 🌍 Languages
 
-Italian (native) · French (fluent) · English (professional) · Portuguese (intermediate)
+Italian (native) · French (professional) · English (professional) · Portuguese (intermediate)
 
 ## 📫 Contact
 
