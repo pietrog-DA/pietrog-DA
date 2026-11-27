@@ -4,6 +4,8 @@
 
 I moved into data after 15 years in hospitality (7 as a restaurant manager) and 5 years in customer and quality operations, where I audited the work of 26 content moderators and reported quality findings to management. In 2026 I completed the Ironhack Data Analytics Bootcamp, and my final project took 2nd place.
 
+🌐 **Portfolio:** [pietrog-da.github.io](https://pietrog-da.github.io)
+
 🔎 Open to **Data Analyst / BI Analyst** roles in Lisbon or remote in Portugal.
 
 ---
@@ -33,4 +35,4 @@ Italian (native) · French (professional) · English (professional) · Portugues
 
 ## 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/simonpietro-guido-ab1b76207) · pietroguido90@gmail.com
+[Portfolio](https://pietrog-da.github.io) · [LinkedIn](https://www.linkedin.com/in/simonpietro-guido-ab1b76207) · pietroguido90@gmail.com
